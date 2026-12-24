@@ -1,0 +1,5 @@
+*.cdesk
+*.doc
+*.docx
+*.pdf
+node_modules/
